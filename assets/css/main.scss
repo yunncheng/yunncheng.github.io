@@ -63,13 +63,14 @@
 
         .paper-box-media {
             position: relative;
-            width: 100%;
-            max-width: 400px;
+            width: 400px;
+            max-width: 100%;
         }
 
         .paper-box-video {
             display: block;
-            width: 100%;
+            width: 400px;
+            max-width: 100%;
             height: auto;
             aspect-ratio: 16 / 9;
             object-fit: cover;
