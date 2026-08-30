@@ -60,6 +60,22 @@
             box-shadow: 3px 3px 6px #888;
             object-fit: cover;
         }
+
+        .paper-box-media {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .paper-box-video {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            background: #000;
+            box-shadow: 3px 3px 6px #888;
+        }
     }
     
     .paper-box-text{

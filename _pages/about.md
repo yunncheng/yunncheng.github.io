@@ -24,12 +24,32 @@ My research interests lie at the Vision-Language Models (VLMs), encompassing tra
 I am currently a Tencent Qingyun Program research intern.
 
 # 🔥 News
+- *2026.08*: &nbsp;📰 [GameWAM](https://arxiv.org/abs/2608.26200v1) is available on arXiv (**arXiv 2026**).
 - *2026.05*: &nbsp;🎉 [OmniAID](https://arxiv.org/abs/2511.08423) was accepted by **ICML 2026**!
 - *2025.12*: &nbsp;🎉 [MMRL++](https://arxiv.org/abs/2505.10088) was accepted by **IJCV 2026**!
 - *2025.02*: &nbsp;🎉 [MMRL](https://arxiv.org/abs/2503.08497) was accepted by **CVPR 2025**!
 - *2024.03*: &nbsp;🎉 [JoAPR](https://openaccess.thecvf.com/content/CVPR2024/papers/Guo_JoAPR_Cleaning_the_Lens_of_Prompt_Learning_for_Vision-Language_Models_CVPR_2024_paper.pdf) was accepted by **CVPR 2024**!
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div class="paper-box-media"><div class="badge">arXiv 2026</div>
+<video class="paper-box-video" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/images/paper/GameWAM-poster.jpg' | relative_url }}" aria-label="GameWAM gameplay and native-action control demonstration">
+  <source src="{{ '/assets/videos/gamewam-demo.mp4' | relative_url }}" type="video/mp4">
+  Your browser does not support embedded video. <a href="https://yunncheng.github.io/GameWAM/">View the GameWAM project page.</a>
+</video>
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+[**GameWAM: A World Action Model for Video Games**](https://arxiv.org/abs/2608.26200v1)
+
+**Yuncheng Guo**, Zhanqiu Zhang, Yiwen Guo, Weijia Li
+
+A world-action model for native closed-loop gameplay and GUI control.
+
+[【**Project**】](https://yunncheng.github.io/GameWAM/) [【**Paper**】](https://arxiv.org/abs/2608.26200v1) [【**Code**】](https://github.com/yunncheng/GameWAM)
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/paper/OmniAID.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -38,7 +58,7 @@ I am currently a Tencent Qingyun Program research intern.
 
 **Yuncheng Guo**, Junyan Ye, Chenjue Zhang, Hengrui Kang, Haohuan Fu, Conghui He, Weijia Li
 
-[【**Paper**】](https://arxiv.org/abs/2511.08423) [【**Code**】](https://github.com/yunncheng/OmniAID)
+[【**Project**】](https://yunncheng.github.io/OmniAID/) [【**Demo**】](https://huggingface.co/spaces/Yunncheng/OmniAID-Demo) [【**Paper**】](https://arxiv.org/abs/2511.08423) [【**Code**】](https://github.com/yunncheng/OmniAID)
 
 </div>
 </div>
