@@ -24,8 +24,8 @@ My current research focuses on large language model (LLM) post-training and recu
 I currently work with the inclusionAI team at Ant Group's AGI Center, where I focus on data RSI and RL for long-horizon coding agents.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 [GameWAM](https://arxiv.org/abs/2608.26200v1) was accepted by **ICLR 2027**!
 - *2026.11*: &nbsp;📰 [ReMoT](https://arxiv.org/html/2611.34719v1), our work on AI-generated image detection with a frozen visual backbone, is available on arXiv.
-- *2026.08*: &nbsp;📰 [GameWAM](https://arxiv.org/abs/2608.26200v1) is available on arXiv (**arXiv 2026**). The first world-action model for native closed-loop gameplay and GUI control.
 - *2026.05*: &nbsp;🎉 [OmniAID](https://arxiv.org/abs/2511.08423) was accepted by **ICML 2026**!
 - *2025.12*: &nbsp;🎉 [MMRL++](https://arxiv.org/abs/2505.10088) was accepted by **IJCV 2026**!
 - *2025.02*: &nbsp;🎉 [MMRL](https://arxiv.org/abs/2503.08497) was accepted by **CVPR 2025**!
@@ -35,7 +35,7 @@ I currently work with the inclusionAI team at Ant Group's AGI Center, where I fo
 
 ## Game Agents & World Action Models (WAMs)
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-box-media"><div class="badge">arXiv 2026</div>
+<div class='paper-box'><div class='paper-box-image'><div class="paper-box-media"><div class="badge">ICLR 2027</div>
 <video class="paper-box-video" width="400" height="225" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/images/paper/GameWAM-poster.jpg' | relative_url }}" aria-label="GameWAM gameplay and native-action control demonstration">
   <source src="{{ '/assets/videos/gamewam-demo.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support embedded video. <a href="https://yunncheng.github.io/GameWAM/">View the GameWAM project page.</a>
